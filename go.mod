@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/go-logr/logr v1.4.4
-	github.com/neo4j/neo4j-go-driver/v5 v5.28.6
+	github.com/neo4j/neo4j-go-driver/v5 v5.28.7
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/prometheus/client_golang v1.25.0
